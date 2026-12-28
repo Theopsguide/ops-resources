@@ -63,6 +63,7 @@ Each entry includes the name and a direct link to its official website for easy 
 - [Moz](https://moz.com) – SEO insights and search engine tools
 - [Canva](https://www.canva.com) – Design graphics with drag-and-drop interface
 - [BuzzSumo](https://buzzsumo.com) – Discover trending content and influencers
+- [Sofia](https://www.sofia-post.com/en) – Draft and schedule social posts from photos sent through WhatsApp
 
 ## Finance & Accounting
 - [QuickBooks](https://quickbooks.intuit.com) – Small business accounting and bookkeeping software
